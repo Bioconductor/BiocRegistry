@@ -19,7 +19,7 @@ hostname will change; set the `BiocRegistry.url` option or the
 
 ```r
 ## install.packages("remotes")
-remotes::install_github("LiNk-NY/BiocRegistry")
+remotes::install_github("Bioconductor/BiocRegistry")
 ```
 
 ## Features
